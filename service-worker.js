@@ -1,4 +1,4 @@
-const CACHE = 'frog-bingo-v6';
+const CACHE = 'frog-bingo-v7';
 const PRECACHE = [
   './',
   './index.html',
